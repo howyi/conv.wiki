@@ -1,6 +1,10 @@
 ## Install
 `composer require howyi/conv --dev`
 
+## Pages
+* [[Configuration|Config]]
+* [[Schema detail|Schema]]
+
 #### Create schema file (YAML or JSON)
 convdb/tbl_user.yml
 ```yaml
@@ -42,5 +46,3 @@ foreach ($alter->getMigrationList() as $migration) {
     $pdo->exec($migration->getUp());
 }
 ```
-# [[Configuration|Config]]
-# [[Schema detail|Schema]]
