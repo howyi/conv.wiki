@@ -42,3 +42,5 @@ foreach ($alter->getMigrationList() as $migration) {
     $pdo->exec($migration->getUp());
 }
 ```
+# [[Configuration|Config]]
+# [[Schema detail|Schema]]
