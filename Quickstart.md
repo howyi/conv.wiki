@@ -1,4 +1,3 @@
-# Quickstart
 ## Install
 `composer require howyi/conv --dev`
 
