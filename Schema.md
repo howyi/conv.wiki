@@ -1,4 +1,3 @@
-# Schema
 ## table
 schema filename = table name ex) tbl_user.yml = tbl_user
 
