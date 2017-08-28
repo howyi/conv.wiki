@@ -1,6 +1,30 @@
 # Schema
+## table
 schema filename = table name ex) tbl_user.yml = tbl_user
 
+require keys
+* comment
+* column
+
+optional keys
+* primary_key
+* index
+
+## column
+require keys
+* type  
+  MySQL types
+* comment
+optional keys
+* default
+* attribute  
+  usable: `auto_increment, unsigned, nullable`
+
+## index
+require keys
+* is_unique (bool)
+* column  
+  column string array
 ```yaml
 comment: 'User management table'
 column:
