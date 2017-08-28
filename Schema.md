@@ -1,7 +1,8 @@
 Schema parser using [howyi/evi](https://github.com/howyi/evi) with all options. (eval, $ref, $ext)
 
 ## table
-schema filename = table name ex) tbl_user.yml = tbl_user
+schema filename = table name  
+_ex) tbl_user.yml = tbl_user_
 
 require keys
 * comment
