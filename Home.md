@@ -3,7 +3,7 @@
 
 ## Pages
 * [[Configuration|Config]]
-* [[Schema detail|Schema]]
+* [[Schema details|Schema]]
 
 #### Create schema file (YAML or JSON)
 convdb/tbl_user.yml
