@@ -1,6 +1,6 @@
 # Quickstart
 ## Install
-`composer require howyi/conv`
+`composer require howyi/conv --dev`
 
 #### Create schema file (YAML or JSON)
 convdb/tbl_user.yml
