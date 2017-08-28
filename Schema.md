@@ -24,7 +24,9 @@ optional keys
 require keys
 * is_unique (bool)
 * column  
-  column string array
+  column string array  
+
+## example
 ```yaml
 comment: 'User management table'
 column:
