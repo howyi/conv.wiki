@@ -15,6 +15,7 @@ require keys
 * type  
   MySQL types
 * comment
+
 optional keys
 * default
 * attribute  
