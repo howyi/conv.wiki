@@ -1,4 +1,4 @@
-Schema parser using [howyi/evi](https://github.com/howyi/evi) with all options. (eval, $ref, $ext)
+Schema parser using [howyi/evi](https://github.com/howyi/evi/wiki/Functions) with all options. (eval, $ref, $ext)
 
 ## table
 schema filename = table name  
